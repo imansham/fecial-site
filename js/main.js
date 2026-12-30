@@ -1,4 +1,4 @@
-// Marsana — mobile navigation
+// Mersana — mobile navigation
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
 
