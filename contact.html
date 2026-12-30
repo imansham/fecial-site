@@ -33,8 +33,8 @@
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
 
   <link rel="stylesheet" href="css/fonts.css?v=3.0">
-  <link rel="stylesheet" href="css/style.css?v=3.4">
-  <script src="js/main.js?v=3.1" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=3.5">
+  <script src="js/main.js?v=3.2" defer></script>
 
   <!-- داده‌های ساختاریافته (Schema.org) -->
   <script type="application/ld+json">
@@ -48,7 +48,9 @@
         "name": "کلینیک مرسانا",
         "description": "کلینیک تخصصی فیشال، لاغری و ماساژ طبی بانوان در مشهد",
         "inLanguage": "fa-IR",
-        "publisher": { "@id": "https://fecial.ir/#organization" }
+        "publisher": {
+          "@id": "https://fecial.ir/#organization"
+        }
       },
       {
         "@type": "HealthAndBeautyBusiness",
@@ -66,7 +68,7 @@
           "width": 1200,
           "height": 630
         },
-        "description": "کلینیک مرسانا در مشهد؛ ارائه خدمات تخصصی فیشال و پاکسازی پوست، لاغری موضعی با کویتیشن و ماساژ طبی ویژه بانوان توسط کادر مجرب، متخصص و باتجربه خانم.",
+        "description": "کلینیک مرسانا در مشهد؛ ارائه خدمات تخصصی فیشال و پاکسازی صورت، لاغری موضعی با کویتیشن و ماساژ درمانی ویژه بانوان توسط کادر مجرب، متخصص و باتجربه خانم.",
         "telephone": "+989010110338",
         "address": {
           "@type": "PostalAddress",
@@ -78,7 +80,14 @@
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+            "dayOfWeek": [
+              "Saturday",
+              "Sunday",
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday"
+            ],
             "opens": "09:00",
             "closes": "20:00"
           }
@@ -89,9 +98,22 @@
           "longitude": 59.515
         },
         "hasMap": "https://www.google.com/maps/search/?api=1&query=36.3133,59.515",
-        "sameAs": ["https://www.instagram.com/mehrsana_massag/"],
-        "areaServed": { "@type": "City", "name": "مشهد" },
-        "knowsAbout": ["فیشال", "پاکسازی پوست", "جوانسازی صورت", "لاغری موضعی", "کویتیشن", "ماساژ طبی"],
+        "sameAs": [
+          "https://www.instagram.com/mehrsana_massag/"
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "مشهد"
+        },
+        "knowsAbout": [
+          "فیشال",
+          "پاکسازی پوست",
+          "جوان‌سازی صورت",
+          "لاغری موضعی",
+          "کویتیشن",
+          "ماساژ درمانی",
+          "ماساژ طبی"
+        ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "خدمات کلینیک مرسانا",
@@ -102,31 +124,279 @@
                 "@type": "Service",
                 "name": "خدمات فیشال و پاکسازی صورت",
                 "serviceType": "فیشال",
-                "provider": { "@id": "https://fecial.ir/#organization" },
-                "areaServed": { "@type": "City", "name": "مشهد" },
-                "audience": { "@type": "PeopleAudience", "audienceType": "بانوان" }
+                "description": "خدمات فیشال و پاکسازی صورت شامل پلازما تراپی، اسید تراپی، مزونیدلینگ، هایفو، کربوکسی تراپی، هیدرودرمی و سایر مراقبت‌های تخصصی پوست.",
+                "provider": {
+                  "@id": "https://fecial.ir/#organization"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "مشهد"
+                },
+                "audience": {
+                  "@type": "PeopleAudience",
+                  "audienceType": "بانوان"
+                },
+                "hasOfferCatalog": {
+                  "@type": "OfferCatalog",
+                  "name": "خدمات فیشال و پاکسازی صورت",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "پلازما تراپی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "اسید تراپی صورت"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "مزونیدلینگ"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "رفع خطوط با نخ کلاژن"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "کربوکسی تراپی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "آبرسانی هیدرودرمی و آراف صورت"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "هایفو صورت"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "آنزیم تراپی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "حلزون تراپی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "وکس صورت"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "حذف لک، ضایعات و آثار پوستی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "حذف دائم موهای سفید"
+                      }
+                    }
+                  ]
+                }
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "لاغری موضعی با کویتیشن",
+                "name": "کویتیشن و لاغری موضعی",
                 "serviceType": "لاغری موضعی",
-                "provider": { "@id": "https://fecial.ir/#organization" },
-                "areaServed": { "@type": "City", "name": "مشهد" },
-                "audience": { "@type": "PeopleAudience", "audienceType": "بانوان" }
+                "description": "خدمات کویتیشن و لاغری موضعی برای شکم و پهلو، صورت و غبغب، سینه و سایر نواحی بدن.",
+                "provider": {
+                  "@id": "https://fecial.ir/#organization"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "مشهد"
+                },
+                "audience": {
+                  "@type": "PeopleAudience",
+                  "audienceType": "بانوان"
+                },
+                "hasOfferCatalog": {
+                  "@type": "OfferCatalog",
+                  "name": "کویتیشن و لاغری موضعی",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "کویتیشن شکم و پهلو"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "کویتیشن و آراف صورت و غبغب"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "کاهش سایز و لیفت سینه"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "کویتیشن سایر نواحی بدن"
+                      }
+                    }
+                  ]
+                }
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "ماساژ طبی",
-                "serviceType": "ماساژ طبی",
-                "provider": { "@id": "https://fecial.ir/#organization" },
-                "areaServed": { "@type": "City", "name": "مشهد" },
-                "audience": { "@type": "PeopleAudience", "audienceType": "بانوان" }
+                "name": "ماساژ درمانی",
+                "serviceType": "ماساژ درمانی",
+                "description": "خدمات ماساژ درمانی شامل ماساژ سوئدی، تایلندی، روسی درمانی، ریلکسی، لاغری، شکلات، بادکش و ماساژهای اسپای ویژه.",
+                "provider": {
+                  "@id": "https://fecial.ir/#organization"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "مشهد"
+                },
+                "audience": {
+                  "@type": "PeopleAudience",
+                  "audienceType": "بانوان"
+                },
+                "hasOfferCatalog": {
+                  "@type": "OfferCatalog",
+                  "name": "ماساژ درمانی",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ سوئدی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ تایلندی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ روسی درمانی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ ریلکسی"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ لاغری"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ شکلات"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ سر و صورت"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ گردن، شانه و کمر"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ کف پا و ساق پا"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ ترکیبی درمانی فول‌بادی همراه سر و صورت"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژهای اسپای ویژه"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "ماساژ درمانی بادکش"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "فرم‌دهی باسن و سینه"
+                      }
+                    }
+                  ]
+                }
               }
             }
           ]
@@ -139,10 +409,18 @@
         "name": "ارتباط با ما | تماس، نشانی و نقشه کلینیک مرسانا در مشهد",
         "description": "تماس با کلینیک مرسانا در مشهد: ۰۹۰۱-۰۱۱-۰۳۳۸، اینستاگرام @mehrsana_massag، نشانی بلوار کوثر، نقشه گوگل و ساعات کاری ۹ صبح تا ۸ شب، همه روزه به‌جز جمعه‌ها.",
         "inLanguage": "fa-IR",
-        "isPartOf": { "@id": "https://fecial.ir/#website" },
-        "about": { "@id": "https://fecial.ir/#organization" },
-        "mainEntity": { "@id": "https://fecial.ir/#organization" },
-        "breadcrumb": { "@id": "https://fecial.ir/contact.html#breadcrumb" },
+        "isPartOf": {
+          "@id": "https://fecial.ir/#website"
+        },
+        "about": {
+          "@id": "https://fecial.ir/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://fecial.ir/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://fecial.ir/contact.html#breadcrumb"
+        },
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://fecial.ir/images/og-cover.jpg",
@@ -155,8 +433,18 @@
         "@type": "BreadcrumbList",
         "@id": "https://fecial.ir/contact.html#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "صفحه نخست", "item": "https://fecial.ir/" },
-          { "@type": "ListItem", "position": 2, "name": "ارتباط با ما", "item": "https://fecial.ir/contact.html" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "صفحه نخست",
+            "item": "https://fecial.ir/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ارتباط با ما",
+            "item": "https://fecial.ir/contact.html"
+          }
         ]
       }
     ]
@@ -199,11 +487,87 @@
         <span class="brand-text"><b>مرسانا</b><small>کلینیک تخصصی زیبایی و مراقبت پوست</small></span>
       </a>
       <nav class="main-nav" id="main-nav" aria-label="منوی اصلی">
-        <a href="index.html">صفحه نخست</a>
-        <a href="index.html#facial">خدمات فیشال</a>
-        <a href="index.html#slimming">لاغری و ماساژ طبی</a>
-        <a href="about.html">درباره ما</a>
-        <a href="contact.html" aria-current="page">ارتباط با ما</a>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">صفحه نخست</a></li>
+          <li class="nav-item has-mega">
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-services">
+              خدمات
+              <svg class="icon nav-caret" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+            <div class="mega" id="nav-services">
+              <div class="mega-inner">
+                <div class="mega-col mega-col-facial">
+                  <div class="mega-head-row">
+                    <a class="mega-head" href="index.html#facial">
+                      <span class="mega-num">۰۱</span>
+                      <span><b>فیشال و پاکسازی صورت</b><small>پاکسازی، آبرسانی و جوان‌سازی پوست</small></span>
+                    </a>
+                    <button class="mega-toggle" type="button" aria-expanded="false" aria-controls="mega-list-facial" aria-label="نمایش خدمات فیشال و پاکسازی صورت"><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                  </div>
+                  <ul class="mega-list" id="mega-list-facial">
+                    <li><a href="index.html#srv-facial-plasma">پلازما تراپی</a></li>
+                    <li><a href="index.html#srv-facial-acid">اسید تراپی صورت</a></li>
+                    <li><a href="index.html#srv-facial-meso">مزونیدلینگ</a></li>
+                    <li><a href="index.html#srv-facial-thread">رفع خطوط با نخ کلاژن</a></li>
+                    <li><a href="index.html#srv-facial-carboxy">کربوکسی تراپی</a></li>
+                    <li><a href="index.html#srv-facial-hydro">آبرسانی هیدرودرمی و آراف صورت</a></li>
+                    <li><a href="index.html#srv-facial-hifu">هایفو صورت</a></li>
+                    <li><a href="index.html#srv-facial-enzyme">آنزیم تراپی</a></li>
+                    <li><a href="index.html#srv-facial-snail">حلزون تراپی</a></li>
+                    <li><a href="index.html#srv-facial-wax">وکس صورت</a></li>
+                    <li><a href="index.html#srv-facial-lesion">حذف لک، ضایعات و آثار پوستی</a></li>
+                    <li><a href="index.html#srv-facial-whitehair">حذف دائم موهای سفید</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col mega-col-slimming">
+                  <div class="mega-head-row">
+                    <a class="mega-head" href="index.html#slimming">
+                      <span class="mega-num">۰۲</span>
+                      <span><b>کویتیشن و لاغری</b><small>لاغری موضعی بدون جراحی</small></span>
+                    </a>
+                    <button class="mega-toggle" type="button" aria-expanded="false" aria-controls="mega-list-slimming" aria-label="نمایش خدمات کویتیشن و لاغری"><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                  </div>
+                  <ul class="mega-list" id="mega-list-slimming">
+                    <li><a href="index.html#srv-slim-abdomen">کویتیشن شکم و پهلو</a></li>
+                    <li><a href="index.html#srv-slim-face">کویتیشن و آراف صورت و غبغب</a></li>
+                    <li><a href="index.html#srv-slim-breast">کاهش سایز و لیفت سینه</a></li>
+                    <li><a href="index.html#srv-slim-areas">کویتیشن سایر نواحی بدن</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col mega-col-massage">
+                  <div class="mega-head-row">
+                    <a class="mega-head" href="index.html#massage">
+                      <span class="mega-num">۰۳</span>
+                      <span><b>ماساژ درمانی</b><small>آرامش، ریکاوری و رفع خستگی</small></span>
+                    </a>
+                    <button class="mega-toggle" type="button" aria-expanded="false" aria-controls="mega-list-massage" aria-label="نمایش خدمات ماساژ درمانی"><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                  </div>
+                  <ul class="mega-list" id="mega-list-massage">
+                    <li><a href="index.html#srv-massage-swedish">ماساژ سوئدی</a></li>
+                    <li><a href="index.html#srv-massage-thai">ماساژ تایلندی</a></li>
+                    <li><a href="index.html#srv-massage-russian">ماساژ روسی درمانی</a></li>
+                    <li><a href="index.html#srv-massage-relax">ماساژ ریلکسی</a></li>
+                    <li><a href="index.html#srv-massage-slim">ماساژ لاغری</a></li>
+                    <li><a href="index.html#srv-massage-chocolate">ماساژ شکلات</a></li>
+                    <li><a href="index.html#srv-massage-head">ماساژ سر و صورت</a></li>
+                    <li><a href="index.html#srv-massage-neck">ماساژ گردن، شانه و کمر</a></li>
+                    <li><a href="index.html#srv-massage-foot">ماساژ کف پا و ساق پا</a></li>
+                    <li><a href="index.html#srv-massage-fullbody">ماساژ ترکیبی درمانی فول‌بادی همراه سر و صورت</a></li>
+                    <li><a href="index.html#srv-massage-spa">ماساژهای اسپای ویژه</a></li>
+                    <li><a href="index.html#srv-massage-cupping">ماساژ درمانی بادکش</a></li>
+                    <li><a href="index.html#srv-massage-shaping">فرم‌دهی باسن و سینه</a></li>
+                  </ul>
+                </div>
+                <div class="mega-foot">
+                  <span>برای انتخاب خدمت مناسب، پیش از رزرو با ما مشورت کنید.</span>
+                  <a href="contact.html">تماس و رزرو وقت<svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html">درباره ما</a></li>
+          <li class="nav-item"><a href="contact.html" aria-current="page">ارتباط با ما</a></li>
+        </ul>
       </nav>
       <div class="header-actions">
         <a class="header-cta" href="tel:09010110338" aria-label="رزرو وقت با تماس تلفنی">
@@ -313,8 +677,9 @@
       <nav class="footer-col" aria-label="دسترسی سریع">
         <h2>دسترسی سریع</h2>
         <a href="index.html">صفحه نخست</a>
-        <a href="index.html#facial">خدمات فیشال</a>
-        <a href="index.html#slimming">لاغری و ماساژ طبی</a>
+        <a href="index.html#facial">فیشال و پاکسازی صورت</a>
+        <a href="index.html#slimming">کویتیشن و لاغری</a>
+        <a href="index.html#massage">ماساژ درمانی</a>
         <a href="about.html">درباره ما</a>
         <a href="contact.html" aria-current="page">ارتباط با ما</a>
       </nav>
