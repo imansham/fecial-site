@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Build css/fonts.css with the local woff2 fonts embedded as data URIs.
 
 Embedding keeps the page working when index.html is opened directly from disk
@@ -69,7 +69,11 @@ for f in FACES:
     parts.append(f"  font-family: '{f['family']}';")
     parts.append(f"  font-style: {f['style']};")
     parts.append(f"  font-weight: {f['weight']};")
-    parts.append("  font-display: swap;")
+    # The embedded data-URI fonts are ready before first paint in practice, so
+    # 'optional' renders Vazirmatn immediately and avoids a late fallback->webfont
+    # reflow (mobile CLS). If a very slow device misses the swap window, Tahoma
+    # is used for that visit instead of shifting the layout.
+    parts.append("  font-display: optional;")
     parts.append(f"  src: url(data:font/woff2;base64,{b64}) format('woff2');")
     if "urange" in f:
         parts.append(f"  unicode-range: {f['urange']};")

@@ -32,9 +32,9 @@
   <link rel="icon" href="images/favicon-48x48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
 
-  <link rel="stylesheet" href="css/fonts.css?v=3.0">
-  <link rel="stylesheet" href="css/style.css?v=3.9">
-  <script src="js/main.js?v=3.2" defer></script>
+  <link rel="stylesheet" href="css/fonts.css?v=3.1">
+  <link rel="stylesheet" href="css/style.css?v=4.0">
+  <script src="js/main.js?v=3.3" defer></script>
 
   <!-- داده‌های ساختاریافته (Schema.org) -->
   <script type="application/ld+json">
@@ -60,16 +60,44 @@
         "url": "https://fecial.ir/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://fecial.ir/images/favicon.svg"
+          "url": "https://fecial.ir/images/apple-touch-icon.png",
+          "width": 180,
+          "height": 180
         },
-        "image": {
-          "@type": "ImageObject",
-          "url": "https://fecial.ir/images/og-cover.jpg",
-          "width": 1200,
-          "height": 630
-        },
+        "image": [
+          {
+            "@type": "ImageObject",
+            "url": "https://fecial.ir/images/og-cover.jpg",
+            "width": 1200,
+            "height": 630
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://fecial.ir/images/facial-hero.webp",
+            "width": 1000,
+            "height": 1500
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://fecial.ir/images/slimming-cavitation.webp",
+            "width": 1200,
+            "height": 750
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://fecial.ir/images/body-care.webp",
+            "width": 1300,
+            "height": 867
+          }
+        ],
         "description": "کلینیک مرسانا در مشهد؛ ارائه خدمات تخصصی فیشال و پاکسازی صورت، لاغری موضعی با کویتیشن و ماساژ درمانی ویژه بانوان توسط کادر مجرب، متخصص و باتجربه خانم.",
         "telephone": "+989010110338",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+989010110338",
+          "contactType": "رزرو و مشاوره",
+          "availableLanguage": "fa"
+        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "بلوار کوثر",
@@ -122,9 +150,11 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
+                "@id": "https://fecial.ir/#service-facial",
                 "name": "خدمات فیشال و پاکسازی صورت",
                 "serviceType": "فیشال",
                 "description": "خدمات فیشال و پاکسازی صورت شامل پلازما تراپی، اسید تراپی، مزونیدلینگ، هایفو، کربوکسی تراپی، هیدرودرمی و سایر مراقبت‌های تخصصی پوست.",
+                "url": "https://fecial.ir/#facial",
                 "provider": {
                   "@id": "https://fecial.ir/#organization"
                 },
@@ -244,9 +274,11 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
+                "@id": "https://fecial.ir/#service-slimming",
                 "name": "کویتیشن و لاغری موضعی",
                 "serviceType": "لاغری موضعی",
                 "description": "خدمات کویتیشن و لاغری موضعی برای شکم و پهلو، صورت و غبغب، سینه و سایر نواحی بدن.",
+                "url": "https://fecial.ir/#slimming",
                 "provider": {
                   "@id": "https://fecial.ir/#organization"
                 },
@@ -302,9 +334,11 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
+                "@id": "https://fecial.ir/#service-massage",
                 "name": "ماساژ درمانی",
                 "serviceType": "ماساژ درمانی",
                 "description": "خدمات ماساژ درمانی شامل ماساژ سوئدی، تایلندی، روسی درمانی، ریلکسی، لاغری، شکلات، بادکش و ماساژهای اسپای ویژه.",
+                "url": "https://fecial.ir/#massage",
                 "provider": {
                   "@id": "https://fecial.ir/#organization"
                 },
@@ -701,7 +735,7 @@
           <img src="images/mersana-logo.svg" alt="لوگوی کلینیک مرسانا" width="52" height="52">
           <span class="brand-text"><b>مرسانا</b><small>کلینیک تخصصی زیبایی و مراقبت پوست</small></span>
         </a>
-        <p>مراقبت حرفه‌ای از پوست و بدن در مشهد؛ ویژه بانوان، با کادر مجرب و متخصص خانم.</p>
+        <p>مراقبت حرفه‌ای از پوست و بدن در مشهد؛ ویژهٔ بانوان.</p>
         <nav class="footer-links" aria-label="سایت‌های مرتبط">
           <h2>سایت‌های مرتبط</h2>
           <ul>

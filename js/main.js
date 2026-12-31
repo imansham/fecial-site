@@ -142,3 +142,47 @@
     }
   });
 })();
+
+// Mersana — homepage service finder (progressive enhancement: without JS all
+// groups stay visible; with JS the need-based filter is revealed and works).
+(() => {
+  const finders = document.querySelectorAll('[data-srv-finder]');
+  if (!finders.length) return;
+  finders.forEach((finder) => {
+    const filter = finder.querySelector('[data-srv-filter]');
+    const groups = Array.from(finder.querySelectorAll('[data-srv-group]'));
+    if (!filter || !groups.length) return;
+    const buttons = Array.from(filter.querySelectorAll('[data-srv-filter-btn]'));
+    if (!buttons.length) return;
+
+    const apply = (value) => {
+      buttons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.srvFilterBtn === value));
+      });
+      groups.forEach((group) => {
+        group.hidden = value !== 'all' && group.dataset.srvGroup !== value;
+      });
+    };
+
+    const groupFromHash = () => {
+      const id = decodeURIComponent((window.location.hash || '').slice(1));
+      if (!id) return null;
+      const target = document.getElementById(id);
+      const group = target ? target.closest('[data-srv-group]') : null;
+      return group ? group.dataset.srvGroup : null;
+    };
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => apply(btn.dataset.srvFilterBtn));
+    });
+
+    const pressed = buttons.find((btn) => btn.getAttribute('aria-pressed') === 'true') || buttons[0];
+    filter.hidden = false;
+    apply(groupFromHash() || pressed.dataset.srvFilterBtn);
+
+    window.addEventListener('hashchange', () => {
+      const fromHash = groupFromHash();
+      if (fromHash) apply(fromHash);
+    });
+  });
+})();
